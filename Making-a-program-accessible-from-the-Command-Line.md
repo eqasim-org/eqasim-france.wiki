@@ -14,6 +14,8 @@ Then, tell your system where all the osmosis code is stored:
 This will look something like this if you write out:
 `OSMOSIS_HOME=/drivename/username/osmosis`
 
+If you are getting errors about not having Java or Maven installed despite having them installed, then you probably need to add them to you path as described above. 
+
 ## Other Systems
 If you are using the ile-de-france pipeline on a Windows or Mac, please do share how you made Osmosis available from your system's command line. :) 
 
