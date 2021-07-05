@@ -5,4 +5,5 @@ Things like:
 * [how to use ftp](https://github.com/eqasim-org/ile-de-france/wiki/Using-FTP)
 * [how to make a program available from the command line](https://github.com/eqasim-org/ile-de-france/wiki/Making-a-program-accessible-from-the-Command-Line)
 * troubleshooting tips for common errors
+* which IDEs and other "coding accessories" other users of this repository use to make their work easier
 
